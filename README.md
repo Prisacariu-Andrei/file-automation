@@ -16,8 +16,8 @@ Script Python pentru Windows care:
 Necesita Python 3.12+
 
 ...
-python -m venv venv
+python -m venv .venv
 .venv\Scripts\activate
-pip install -r requirments.txt
+pip install -r requirements.txt
 python main.py
 ...
